@@ -22,7 +22,7 @@
 .top-categories{grid-area:cats}
 .top-category{display:flex;align-items:center;padding:10px 14px;border-radius:9px;font:600 12px var(--display);letter-spacing:.03em;transition:transform .2s,filter .2s}
 .top-category:hover,.top-category:focus-visible{transform:translateY(-2px);filter:saturate(1.15)}
-.top-home{background:var(--lilac)}.top-about{background:var(--pink)}.top-art{background:var(--blue)}.top-motion{background:var(--yellow)}.top-game{background:var(--mint)}
+.top-home{background:var(--pink)}.top-about{background:var(--lilac)}.top-art{background:var(--blue)}.top-motion{background:var(--yellow)}.top-game{background:var(--mint)}
 .wordmark{grid-area:logo;justify-self:start}
 .logo-placeholder{width:96px;height:40px;border:1px dashed rgba(52,50,60,.35);border-radius:10px;display:grid;place-items:center;font-size:8px;letter-spacing:.12em;color:var(--muted)}
 .hero-banner{width:100%;aspect-ratio:2800 / 1200;margin:0 0 32px;position:relative;overflow:hidden;background:var(--cream)}
@@ -218,3 +218,10 @@
 @media(max-width:760px){.about-page-hero--resume{grid-template-columns:.7fr 1.3fr;padding-bottom:34px}.about-resume-top{grid-template-columns:1fr 1fr}.about-resume-bottom{grid-template-columns:1fr 1fr}.resume-panel{padding:21px 18px}.education-timeline li{grid-template-columns:105px minmax(0,1fr);gap:10px}}
 @media(max-width:560px){.about-resume-top,.about-resume-bottom{grid-template-columns:1fr}.profile-facts{gap:14px 16px}.software-list--labeled{grid-template-columns:repeat(4,minmax(0,1fr))}.education-timeline li{grid-template-columns:1fr;gap:3px}}
 .project-video-frame{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:15px;background:#24232a}
+.about-strip{grid-template-columns:minmax(260px,495px) minmax(0,1fr)}
+.about-resume-button{display:inline-flex;align-items:center;justify-content:center;min-width:148px;padding:14px 30px;border-radius:999px;background:#e8dcf3;color:#55416c;font:600 14px/1 var(--ui);letter-spacing:.06em;box-shadow:0 7px 18px rgba(103,75,128,.1);transition:background .28s ease,transform .28s ease,box-shadow .28s ease}
+.about-resume-button:hover,.about-resume-button:focus-visible{background:#f5dbe5;transform:translateY(-3px);box-shadow:0 11px 22px rgba(176,112,145,.2);outline:none}
+.about-thanks{font:500 12px/1.6 var(--body);color:var(--muted);margin:14px 0 0!important}
+.footer-main--mascot{align-items:center;min-height:190px}
+.footer-mascot{display:block;width:clamp(90px,12vw,150px);height:auto;object-fit:contain;mix-blend-mode:multiply}
+@media(max-width:760px){.about-strip{grid-template-columns:minmax(0,1fr)}.about-strip-copy{grid-column:1/-1}.footer-main--mascot{align-items:center;flex-direction:row;justify-content:space-between;min-height:150px}.footer-mascot{width:clamp(78px,22vw,120px)}}
