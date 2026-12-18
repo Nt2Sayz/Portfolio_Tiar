@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff9f0">
+  <meta name="description" content="A playful space for art, motion and games.">
+  <title>My Creative Universe — Portfolio</title>
+  <script>try { if (sessionStorage.getItem('creative-universe-entered') === 'yes') document.documentElement.classList.add('has-entered'); } catch {}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/media-protection.js"></script>
+  <script defer src="js/main.js"></script>
+  <script defer src="data/projects.js"></script>
+  <script defer src="js/featured.js"></script>
+  <script defer src="js/back-to-top.js"></script>
+</head>
+<body data-section="home" data-root="">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="intro" id="intro" aria-labelledby="intro-title">
+    <div class="intro-spark spark-a" aria-hidden="true">✦</div><div class="intro-spark spark-b" aria-hidden="true">✦</div>
+    <div class="intro-content">
+      <div class="mascot mascot--intro" aria-hidden="true">
+        <img src="assets/images/home/mascot.png" alt="">
+      </div>
+      <h1 id="intro-title"><span>Portfolio</span><span>Tiar</span></h1>
+      <p class="intro-copy">@Cht_hon</p>
+      <button class="enter-button" id="enter-button" type="button">Start</button>
+    </div>
+    <span class="intro-caption">ART · ANIMATION · GAMES</span>
+  </div>
+
+  <header class="site-header" id="top">
+    <a class="wordmark" href="#top" aria-label="My Creative Universe — Return to home"><img class="site-logo" src="assets/icons/logo.png" alt="Portfolio logo"></a>
+    <nav class="secondary-nav" aria-label="Secondary navigation"><a class="contact-button" href="pages/contact.html">Contact</a></nav>
+    <nav class="top-categories" aria-label="Main navigation">
+      <a class="top-category top-home" href="index.html" aria-current="page">HOME</a>
+      <a class="top-category top-about" href="pages/about.html">ABOUT</a><a class="top-category top-art" href="pages/illustration.html">ART</a>
+      <a class="top-category top-motion" href="pages/animation.html">ANIMATION</a>
+      <a class="top-category top-game" href="pages/gamedev.html">GAME</a>
+    </nav>
+  </header>
+
+  <div class="transition-panels" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+  <main id="main">
+    <section class="hero-banner" aria-labelledby="hero-title">
+      <img class="hero-banner-image" src="assets/images/home/home-banner.png" alt="Pastel starry banner with a character on the right and space for text on the left." fetchpriority="high">
+      <div class="banner-copy">
+        <h1 id="hero-title">Portfolio</h1>
+        <p class="banner-subtitle">Cht_Hon</p>
+        <span class="banner-sparkle banner-sparkle--one" aria-hidden="true">✦</span>
+        <span class="banner-sparkle banner-sparkle--two" aria-hidden="true">✧</span>
+        <span class="banner-sparkle banner-sparkle--three" aria-hidden="true">✦</span>
+      </div>
+    </section>
+
+    <section class="about-strip section-wrap" id="about"><div class="about-doodle"><img src="assets/images/profile/about-character.png" alt="Pastel witch character illustration"></div><div><p class="eyebrow">A LITTLE ABOUT ME</p><h2>Curious by nature.<br>Creative by heart.</h2><p>Add your introduction, interests, and approach to your work here.</p></div><a class="round-link" href="pages/about.html" aria-label="Read more about me">↗</a></section>
+
+    <section class="featured" id="featured" aria-labelledby="featured-title">
+      <div class="featured-inner section-wrap">
+        <div class="section-heading featured-heading"><div><p class="eyebrow">A FEW THINGS I MADE</p><h2 id="featured-title">Little highlights<span class="heading-dot">.</span></h2></div></div>
+        <div class="project-grid">
+          <a class="project-card project-one" data-featured-category="illustration" href="pages/illustration.html"></a>
+          <a class="project-card project-two" data-featured-category="animation" href="pages/animation.html"></a>
+          <a class="project-card project-three" data-featured-category="gamedev" href="pages/gamedev.html"></a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer section-wrap" id="contact"><div class="footer-main"><div><p class="eyebrow">HAVE A NICE IDEA?</p><h2>Let’s make<br>something lovely.</h2></div><a class="contact-link" href="pages/contact.html">Contact me <span>↗</span></a></div><div class="footer-bottom"><span>© <span class="footer-year">2026</span> Cht_Hon · CREATIVE UNIVERSE</span><span>MADE WITH A LITTLE MAGIC ✳</span></div></footer>
+  <script defer src="js/transitions.js"></script>
+  <button class="back-to-top" type="button" aria-label="Back to top" title="Back to top"><span aria-hidden="true"></span></button>
+</body>
+</html>
