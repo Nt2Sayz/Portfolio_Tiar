@@ -81,8 +81,8 @@ window.PORTFOLIO_PROJECTS = [
     software: [], role: [], genre: '', engine: '', process: [], credits: [], featured: false, mark: '▷', tone: 'blue'
   },
   {
-    id: 'video-commission', title: 'Commission', category: 'animation', type: 'Commission', year: '2025',
-    description: 'Add your project description here.', thumbnail: 'https://img.youtube.com/vi/MTMjU9CNU7U/hqdefault.jpg', coverImage: '', gallery: [], video: 'https://youtu.be/MTMjU9CNU7U',
+    id: 'video-commission', title: 'Commission03', category: 'animation', type: 'Commission', year: '2025',
+    description: 'Add your project description here.', thumbnail: 'https://img.youtube.com/vi/6KvwAx-vrtM/hqdefault.jpg', coverImage: '', gallery: [], video: 'https://youtu.be/6KvwAx-vrtM',
     software: [], role: [], genre: '', engine: '', process: [], credits: [], featured: false, mark: '▷', tone: 'mint'
   },
   {
