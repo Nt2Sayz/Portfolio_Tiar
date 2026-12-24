@@ -3,7 +3,6 @@
   const images = [...document.querySelectorAll('[data-lightbox-image]')];
   if (!dialog || !images.length) return;
   const image = dialog.querySelector('img');
-  const caption = dialog.querySelector('[data-lightbox-caption]');
   let current = 0;
 
   const show = (index) => {
@@ -12,7 +11,6 @@
     const source = item.dataset.src || item.currentSrc || item.querySelector('img')?.currentSrc || item.querySelector('img')?.src;
     image.src = source;
     image.alt = item.alt || item.querySelector('img')?.alt || '';
-    caption.textContent = item.dataset.caption || item.querySelector('img')?.dataset.caption || image.alt;
   };
   images.forEach((item, index) => item.addEventListener('click', () => {
     show(index);

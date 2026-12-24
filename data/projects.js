@@ -42,7 +42,7 @@ window.PORTFOLIO_PROJECTS = [
   })),
   {
     id: 'video-retrynow', title: 'いますぐ輪廻 - Retry Now', category: 'animation', type: 'University Project', year: '2025',
-    description: 'งานนี้เป็นส่วนนึงของไฟนอลโปรเจค ในวิชาภาพและเสียง มีสมาชิกด้วยกันทั้งหมด 3 คน โดยหน้าที่ที่ได้รับก็จะเป็นการวาดรูปแยกพาร์ทตัวละครทั้งหมด ก่อนนำไปทำ Motion ตัดต่อใส่เพลงและ Effect เพลงนี้จะมาในธีมของสาวน้อยเวทย์มนตร์ผู้กลับชาติมาเกิดวนเวียนซ้ำไปมา', thumbnail: 'https://img.youtube.com/vi/PqkkNYXuCRM/hqdefault.jpg', coverImage: '', gallery: [
+    description: 'งานนี้เป็นส่วนนึงของไฟนอลโปรเจค ในวิชาภาพและเสียง มีสมาชิกด้วยกันทั้งหมด 3 คน โดยหน้าที่ที่ได้รับก็จะเป็นการวาดรูปแยกพาร์ทตัวละครทั้งหมด ก่อนนำไปทำ Motion ตัดต่อเพิ่มพื้นหลังทั้งแบบ 2D ผสมกับ 3D ก่อนจะใส่เพลงและ Effect เพลงนี้จะมาในธีมของสาวน้อยเวทย์มนตร์ผู้กลับชาติมาเกิดวนเวียนซ้ำไปมา', thumbnail: 'https://img.youtube.com/vi/PqkkNYXuCRM/hqdefault.jpg', coverImage: '', gallery: [
       { src: 'assets/images/projects/retry-now/process/01.png', alt: 'Retry Now character design sheet', caption: 'Character design and separated parts' },
       { src: 'assets/images/projects/retry-now/process/02.png', alt: 'Retry Now character motion pose sheet', caption: 'Character motion pose exploration' },
       { src: 'assets/images/projects/retry-now/process/03.png', alt: 'Retry Now character action pose sheet', caption: 'Action poses for the animation' },
@@ -55,44 +55,83 @@ window.PORTFOLIO_PROJECTS = [
       'ศิรินทร์ บุญนาดี - UI Designer'], featured: false, mark: '▷', tone: 'pink'
   },
   {
-    id: 'video-candy', title: 'Candy', category: 'animation', type: 'Personal Project', year: '2026',
-    description: 'Add your project description here.', thumbnail: 'https://img.youtube.com/vi/8dR_BovsJ0I/hqdefault.jpg', coverImage: '', gallery: [], video: 'https://youtu.be/8dR_BovsJ0I',
-    software: ['Adobe After Effects / Clip Studio Paint'], role: ['Artist / Editor / VFX'], genre: '', engine: '', process: [], credits: [], featured: false, mark: '▷', tone: 'pink'
+    id: 'video-candy', title: 'キャンディークッキーチョコレート - Candy Cookie Chocolate', category: 'animation', type: 'Personal Project', year: '2026',
+    description: 'งานนี้เป็นโปรเจคส่วนตัวที่สร้างขึ้นมาเพื่อแสดงความสามารถในการออกแบบตัวละครและเคลื่อนไหวด้วยเทคนิค Motion Graphics โดยใช้ตัวละครของตัวเองในการทำวิดีโอประกอบ โดยมาในธีมของการเสพติดขนมหวาน ลูกอม คุกกี้ และช็อคโกแลต', thumbnail: 'https://img.youtube.com/vi/8dR_BovsJ0I/hqdefault.jpg', coverImage: '', gallery: [
+      { src: 'assets/images/projects/candy/process/01-character-poses-original.png', alt: 'Candy character pose sheet, original colors', caption: 'Character pose sheet, original colors' },
+      { src: 'assets/images/projects/candy/process/02-character-poses-color.png', alt: 'Candy character pose sheet, color version', caption: 'Character pose sheet, color version' },
+      { src: 'assets/images/projects/candy/process/03-after-effects.png', alt: 'Candy animation project timeline in After Effects', caption: 'Animation production in After Effects' },
+      { src: 'assets/images/projects/candy/process/04-clip-studio.webp', alt: 'Candy scene artwork in Clip Studio Paint', caption: 'Scene illustration in Clip Studio Paint' }
+    ], video: 'https://youtu.be/8dR_BovsJ0I',
+    software: ['Adobe After Effects / Clip Studio Paint'], role: ['Artist / Editor / VFX'], genre: '', engine: '', process: [], credits: ['HALLO CEL - Music キャンディークッキーチョコレート - Candy Cookie Chocolate'], featured: false, mark: '▷', tone: 'pink'
   },
   {
-    id: 'video-commission01', title: 'Commission 01', category: 'animation', type: 'Commission', year: '2026',
-    description: 'Add your project description here.', thumbnail: 'https://img.youtube.com/vi/3BglmeYYl64/hqdefault.jpg', coverImage: '', gallery: [], video: 'https://youtu.be/3BglmeYYl64',
-    software: ['Adobe After Effects / Clip Studio Paint'], role: ['Artist / Editor / VFX'], genre: '', engine: '', process: [], credits: [], featured: false, mark: '▷', tone: 'blue'
+    id: 'video-commission01', title: 'ループザルーム - Looping Room', category: 'animation', type: 'Commission', year: '2026',
+    description: 'ผลงานนี้เป็นหนึ่งในโปรเจคที่ถูกว่าจ้าง ทำวิดีโอประกอบเพลง โดยทำทั้งการวาดภาพและตัดต่อด้วยเทคนิค Motion Graphics', thumbnail: 'https://img.youtube.com/vi/3BglmeYYl64/hqdefault.jpg', coverImage: '', gallery: [
+      { src: 'assets/images/projects/commission01/process/01-character-designs.png', alt: 'Commission 01 character design sheet', caption: 'Character designs for Looping Room' },
+      { src: 'assets/images/projects/commission01/process/02-after-effects.png', alt: 'Commission 01 project timeline in After Effects', caption: 'Animation production in After Effects' },
+      { src: 'assets/images/projects/commission01/process/03-clip-studio.webp', alt: 'Commission 01 scene artwork in Clip Studio Paint', caption: 'Scene illustration in Clip Studio Paint' }
+    ], video: 'https://youtu.be/3BglmeYYl64',
+    software: ['Adobe After Effects / Clip Studio Paint'], role: ['Artist / Editor / VFX'], genre: '', engine: '', process: [], credits: ['ルシノ - Music ルシノ - Looping Room'], featured: false, mark: '▷', tone: 'blue'
   },
   {
-    id: 'video-commission02', title: 'Commission 02', category: 'animation', type: 'Commission', year: '2026',
-    description: 'Add your project description here.', thumbnail: 'https://img.youtube.com/vi/LPNDzbELLG0/hqdefault.jpg', coverImage: '', gallery: [], video: 'https://youtu.be/LPNDzbELLG0',
-    software: ['Adobe After Effects / Clip Studio Paint'], role: ['Artist / Editor / VFX'], genre: '', engine: '', process: [], credits: [], featured: false, mark: '▷', tone: 'yellow'
+    id: 'video-commission02', title: '雑魚 - Zako', category: 'animation', type: 'Commission', year: '2026',
+    description: 'ผลงานนี้เป็นหนึ่งในโปรเจคที่ถูกว่าจ้าง ทำวิดีโอประกอบเพลง โดยทำทั้งการวาดภาพและตัดต่อด้วยเทคนิค Motion Graphics', thumbnail: 'https://img.youtube.com/vi/LPNDzbELLG0/hqdefault.jpg', coverImage: '', gallery: [
+      { src: 'assets/images/projects/commission02/process/01-character-poses.png', alt: 'Commission 02 character pose sheet', caption: 'Character poses for Zako' },
+      { src: 'assets/images/projects/commission02/process/02-after-effects.png', alt: 'Commission 02 project timeline in After Effects', caption: 'Animation production in After Effects' },
+      { src: 'assets/images/projects/commission02/process/03-clip-studio.png', alt: 'Commission 02 scene artwork in Clip Studio Paint', caption: 'Scene illustration in Clip Studio Paint' }
+    ], video: 'https://youtu.be/LPNDzbELLG0',
+    software: ['Adobe After Effects / Clip Studio Paint'], role: ['Artist / Editor / VFX'], genre: '', engine: '', process: [], credits: ['柊マグネタイト - Music 雑魚 - Zako'], featured: false, mark: '▷', tone: 'yellow'
   },
   {
-    id: 'video-tenshisama', title: 'Tenshi Sama', category: 'animation', type: 'Personal Project', year: '2025',
-    description: 'Add your project description here.', thumbnail: 'https://img.youtube.com/vi/9V8Zb2h1gbo/hqdefault.jpg', coverImage: '', gallery: [], video: 'https://youtu.be/9V8Zb2h1gbo',
-    software: ['Adobe After Effects / Clip Studio Paint'], role: ['Artist / Editor / VFX'], genre: '', engine: '', process: [], credits: [], featured: false, mark: '▷', tone: 'mint'
+    id: 'video-tenshisama', title: 'てんしさまのいうとおり', category: 'animation', type: 'Personal Project', year: '2025',
+    description: 'ผลงานนี้เป็นโปรเจคส่วนตัวที่ทำขึ้นเพื่อทดลองการทำ Frame by frame ผสมกับ Motion Graphics ประกอบกับเพลงสั้นๆจังหวะสนุกๆ', thumbnail: 'https://img.youtube.com/vi/9V8Zb2h1gbo/hqdefault.jpg', coverImage: '', gallery: [
+      { src: 'assets/images/projects/tenshisama/process/01-character-poses.png', alt: 'Tenshisama character pose sheet', caption: 'Character pose and expression sheet' },
+      { src: 'assets/images/projects/tenshisama/process/02-after-effects.png', alt: 'Tenshisama project timeline in After Effects', caption: 'Animation production in After Effects' },
+      { src: 'assets/images/projects/tenshisama/process/03-clip-studio.webp', alt: 'Tenshisama scene artwork in Clip Studio Paint', caption: 'Scene illustration in Clip Studio Paint' }
+    ], video: 'https://youtu.be/9V8Zb2h1gbo',
+    software: ['Adobe After Effects / Clip Studio Paint'], role: ['Artist / Editor / VFX'], genre: '', engine: '', process: [], credits: ['桃寝ちのい - Music てんしさまのいうとおり'], featured: false, mark: '▷', tone: 'mint'
   },
   {
-    id: 'video-kinsei', title: 'Kinsei', category: 'animation', type: 'University Project', year: '2025',
-    description: 'Add your project description here.', thumbnail: 'https://img.youtube.com/vi/ACAq2XNpM5A/hqdefault.jpg', coverImage: '', gallery: [], video: 'https://youtu.be/ACAq2XNpM5A',
-    software: ['Adobe After Effects / Clip Studio Paint'], role: ['Artist / Editor / VFX'], genre: '', engine: '', process: [], credits: [], featured: false, mark: '▷', tone: 'mint'
+    id: 'video-kinsei', title: '金星のダンス', category: 'animation', type: 'University Project', year: '2025',
+    description: 'งานนี้เป็นส่วนนึงของมิเทอมโปรเจค ในวิชาภาพและเสียงที่จัดทำขึ้นด้วยตัวคนเดียว ในงานจะใช้เทคนิด Motion Graphics ผ่านโปรแกรม After Effect โดยใช้ตัวละครของตัวเองมาประกอบภายในงานเพื่อเล่าเรื่องราวการผจญภัยสไตล์แฟนตาซีพร้อมไปกับจังหวะที่สนุกของเพลง', thumbnail: 'https://img.youtube.com/vi/ACAq2XNpM5A/hqdefault.jpg', coverImage: '', gallery: [
+      { src: 'assets/images/projects/kinsei/process/01-character-art.png', alt: 'Kinsei character artwork', caption: 'Character artwork for Kinsei' },
+      { src: 'assets/images/projects/kinsei/process/02-after-effects.png', alt: 'Kinsei project timeline in After Effects', caption: 'Animation production in After Effects' },
+      { src: 'assets/images/projects/kinsei/process/03-clip-studio.webp', alt: 'Kinsei scene artwork in Clip Studio Paint', caption: 'Scene illustration in Clip Studio Paint' }
+    ], video: 'https://youtu.be/ACAq2XNpM5A',
+    software: ['Adobe After Effects / Clip Studio Paint'], role: ['Artist / Editor / VFX'], genre: '', engine: '', process: [], credits: [
+      'ナユタン星人 - Music 金星のダンス',
+      'Sou - Vocal'
+    ], featured: false, mark: '▷', tone: 'mint'
   },
   {
     id: 'video-motion', title: 'Motion', category: 'animation', type: 'Personal Project', year: '2026',
-    description: 'Add your project description here.', thumbnail: 'https://img.youtube.com/vi/N8HnhgBhk60/hqdefault.jpg', coverImage: '', gallery: [], video: 'https://youtube.com/shorts/N8HnhgBhk60',
-    software: ['Adobe After Effects / Clip Studio Paint'], role: ['Artist / Editor / VFX'], genre: '', engine: '', process: [], credits: [], featured: false, mark: '▷', tone: 'yellow'
+    description: 'ผลงานนี้เป็นโปรเจคส่วนตัวที่สร้างขึ้นมาเพื่อแสดงความสามารถในการวาดแยกพาร์ทตัวละคร และเคลื่อนไหวด้วยเทคนิค Motion Graphics โดยใช้ตัวละครของตัวเองในการทำวิดีโอประกอบ', thumbnail: 'https://img.youtube.com/vi/N8HnhgBhk60/hqdefault.jpg', coverImage: '', gallery: [
+      { src: 'assets/images/projects/motion/process/01-character-art.png', alt: 'Motion character artwork in an ornate frame', caption: 'Character artwork for Motion' },
+      { src: 'assets/images/projects/motion/process/02-after-effects.png', alt: 'Motion project timeline in After Effects', caption: 'Animation production in After Effects' },
+      { src: 'assets/images/projects/motion/process/03-clip-studio.webp', alt: 'Motion character illustration in Clip Studio Paint', caption: 'Character illustration in Clip Studio Paint' }
+    ], video: 'https://youtube.com/shorts/N8HnhgBhk60',
+    software: ['Adobe After Effects / Clip Studio Paint'], role: ['Artist / Editor / VFX'], genre: '', engine: '', process: [], credits: ['Myself <3'], featured: false, mark: '▷', tone: 'yellow'
   },
   {
-    id: 'video-shoudai', title: 'Shoudai', category: 'animation', type: 'Personal Project', year: '2025',
-    description: 'Add your project description here.', thumbnail: 'https://img.youtube.com/vi/K_PCf07w4_c/hqdefault.jpg', coverImage: '', gallery: [], video: 'https://youtu.be/K_PCf07w4_c',
-    software: ['Adobe After Effects / Clip Studio Paint'], role: ['Artist / Editor / VFX'], genre: '', engine: '', process: [], credits: [], featured: false, mark: '▷', tone: 'blue'
+    id: 'video-shoudai', title: 'ベノム／かいりきベア', category: 'animation', type: 'Personal Project', year: '2025',
+    description: 'ผลงานนี้เป็นโปรเจคส่วนตัวที่ทำขึ้นเพื่อทดลองการทำ Motion Graphics กับ Visual Effects ประกอบกับเพลงสั้นๆจังหวะสนุกๆ', thumbnail: 'https://img.youtube.com/vi/K_PCf07w4_c/hqdefault.jpg', coverImage: '', gallery: [
+      { src: 'assets/images/projects/shoudai/process/01-character-design.png', alt: 'Shoudai character design artwork', caption: 'Character design for Shoudai' },
+      { src: 'assets/images/projects/shoudai/process/02-after-effects.png', alt: 'Shoudai project timeline in After Effects', caption: 'Animation production in After Effects' },
+      { src: 'assets/images/projects/shoudai/process/03-clip-studio.webp', alt: 'Shoudai scene artwork in Clip Studio Paint', caption: 'Scene illustration in Clip Studio Paint' }
+    ], video: 'https://youtu.be/K_PCf07w4_c',
+    software: ['Adobe After Effects / Clip Studio Paint'], role: ['Artist / Editor / VFX'], genre: '', engine: '', process: [], credits: ['かいりきベア - Music ベノム'], featured: false, mark: '▷', tone: 'blue'
   },
   {
-    id: 'video-commission', title: 'Commission03', category: 'animation', type: 'Commission', year: '2025',
-    description: 'Add your project description here.', thumbnail: 'https://img.youtube.com/vi/6KvwAx-vrtM/hqdefault.jpg', coverImage: '', gallery: [], video: 'https://youtu.be/6KvwAx-vrtM',
-    software: ['Adobe After Effects / Clip Studio Paint'], role: ['Artist / Editor / VFX'], genre: '', engine: '', process: [], credits: [], featured: false, mark: '▷', tone: 'mint'
+    id: 'video-commission', title: 'KAT x Aku P - Affection Addiction ', category: 'animation', type: 'Commission', year: '2025',
+    description: 'ผลงานนี้เป็นหนึ่งในโปรเจคที่ถูกว่าจ้าง ทำวิดีโอประกอบเพลง โดยทำทั้งการวาดภาพและตัดต่อด้วยเทคนิค Motion Graphics', thumbnail: 'https://img.youtube.com/vi/6KvwAx-vrtM/hqdefault.jpg', coverImage: '', gallery: [
+      { src: 'assets/images/projects/commission03/process/01-character-poses.png', alt: 'Commission 03 character pose sheet', caption: 'Character poses for Affection Addiction' },
+      { src: 'assets/images/projects/commission03/process/02-character-artwork.png', alt: 'Commission 03 character artwork', caption: 'Character artwork for Affection Addiction' },
+      { src: 'assets/images/projects/commission03/process/03-after-effects.png', alt: 'Commission 03 project timeline in After Effects', caption: 'Animation production in After Effects' },
+      { src: 'assets/images/projects/commission03/process/04-clip-studio.webp', alt: 'Commission 03 scene artwork in Clip Studio Paint', caption: 'Scene illustration in Clip Studio Paint' }
+    ], video: 'https://youtu.be/6KvwAx-vrtM',
+    software: ['Adobe After Effects / Clip Studio Paint'], role: ['Artist / Editor / VFX'], genre: '', engine: '', process: [], credits: [
+      'KAT x Aku P - Music Affection Addiction'
+    ], featured: false, mark: '▷', tone: 'mint'
   },
   {
     id: 'lost-mage', title: 'Lost Mage', category: 'gamedev', type: 'University Project', year: '2025',
