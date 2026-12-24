@@ -6,35 +6,20 @@
   <meta name="theme-color" content="#fff9f0">
   <meta name="description" content="A playful space for art, motion and games.">
   <title>My Creative Universe — Portfolio</title>
-  <script>try { if (sessionStorage.getItem('creative-universe-entered') === 'yes') document.documentElement.classList.add('has-entered'); } catch {}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
   <script defer src="js/media-protection.js"></script>
-  <script defer src="js/main.js"></script>
   <script defer src="data/projects.js"></script>
   <script defer src="js/featured.js"></script>
   <script defer src="js/back-to-top.js"></script>
 </head>
 <body data-section="home" data-root="">
   <a class="skip-link" href="#main">Skip to content</a>
-  <div class="intro" id="intro" aria-labelledby="intro-title">
-    <div class="intro-spark spark-a" aria-hidden="true">✦</div><div class="intro-spark spark-b" aria-hidden="true">✦</div>
-    <div class="intro-content">
-      <div class="mascot mascot--intro" aria-hidden="true">
-        <img src="assets/images/home/mascot.png" alt="">
-      </div>
-      <h1 id="intro-title"><span>Portfolio</span><span>Tiar</span></h1>
-      <p class="intro-copy">@Cht_hon</p>
-      <button class="enter-button" id="enter-button" type="button">Start</button>
-    </div>
-    <span class="intro-caption">ART · ANIMATION · GAMES</span>
-  </div>
-
   <header class="site-header" id="top">
     <a class="wordmark" href="#top" aria-label="My Creative Universe — Return to home"><img class="site-logo" src="assets/icons/logo.png" alt="Portfolio logo"></a>
-    <nav class="secondary-nav" aria-label="Secondary navigation"><a class="contact-button resume-button" href="pages/about.html">Resume</a></nav>
+    <nav class="secondary-nav" aria-label="Secondary navigation"><a class="contact-button resume-button" href="pages/about.html">About Me</a></nav>
     <nav class="top-categories" aria-label="Main navigation">
       <a class="top-category top-home" href="index.html" aria-current="page">HOME</a>
       <a class="top-category top-art" href="pages/illustration.html">ART</a>
@@ -45,18 +30,17 @@
 
   <div class="transition-panels" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
   <main id="main">
-    <section class="hero-banner" aria-labelledby="hero-title">
-      <img class="hero-banner-image" src="assets/images/home/home-banner.png" alt="Pastel starry banner with a character on the right and space for text on the left." fetchpriority="high">
-      <div class="banner-copy">
-        <h1 id="hero-title">Portfolio</h1>
-        <p class="banner-subtitle">Cht_Hon</p>
-        <span class="banner-sparkle banner-sparkle--one" aria-hidden="true">✦</span>
-        <span class="banner-sparkle banner-sparkle--two" aria-hidden="true">✧</span>
-        <span class="banner-sparkle banner-sparkle--three" aria-hidden="true">✦</span>
-      </div>
+    <a class="hero-banner hero-banner--video" href="#retry-now" aria-label="Scroll down to the Retry Now animation">
+      <video class="hero-banner-video" autoplay muted loop playsinline preload="metadata" poster="assets/images/home/home-banner.png" aria-hidden="true"><source src="assets/videos/home/Render01.mp4" type="video/mp4"></video>
+      <span class="hero-scroll-cue" aria-hidden="true">SCROLL TO EXPLORE <span>↓</span></span>
+    </a>
+
+    <section class="retry-feature section-wrap" id="retry-now" aria-labelledby="retry-title">
+      <div class="retry-video-frame"><iframe src="https://www.youtube.com/embed/PqkkNYXuCRM?rel=0" title="Retry Now — animation video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin" allowfullscreen></iframe></div>
+      <div class="retry-copy"><p class="eyebrow">FEATURED ANIMATION</p><h2 id="retry-title">Retry Now</h2><p class="retry-subtitle">A closer look at this animation project.</p><p class="retry-description">Add a short project description here.</p><dl class="retry-details"><div><dt>Year</dt><dd>Add year</dd></div><div><dt>Role</dt><dd>Add your role</dd></div><div><dt>Tools</dt><dd>Add software used</dd></div></dl></div>
     </section>
 
-    <section class="about-strip section-wrap" id="about"><span class="about-sparkle sparkle-blue" aria-hidden="true">✦</span><span class="about-sparkle sparkle-pink" aria-hidden="true">✧</span><span class="about-sparkle sparkle-yellow" aria-hidden="true">✦</span><span class="about-sparkle sparkle-lilac" aria-hidden="true">✧</span><span class="about-sparkle sparkle-pink sparkle-small" aria-hidden="true">✦</span><span class="about-sparkle sparkle-blue sparkle-small" aria-hidden="true">✧</span><span class="about-sparkle sparkle-yellow sparkle-small" aria-hidden="true">✦</span><div class="about-doodle"><img src="assets/images/profile/about-character.png" alt="Pastel witch character illustration"></div><div class="about-strip-copy"><p class="eyebrow">A LITTLE ABOUT ME</p><a class="about-resume-button" href="pages/about.html">Resume</a><p class="about-thanks">Thanks for your interest in my work.</p></div><div class="about-push-scene" role="img" aria-label="The witch mascot pushing a Clip Studio Paint icon"><img class="about-push-mascot" src="assets/images/profile/Push.gif" alt=""><img class="about-software-icon" src="assets/icons/software/clip-studio.png" alt=""></div></section>
+    <section class="about-strip section-wrap" id="about"><span class="about-sparkle sparkle-blue" aria-hidden="true">✦</span><span class="about-sparkle sparkle-pink" aria-hidden="true">✧</span><span class="about-sparkle sparkle-yellow" aria-hidden="true">✦</span><span class="about-sparkle sparkle-lilac" aria-hidden="true">✧</span><span class="about-sparkle sparkle-pink sparkle-small" aria-hidden="true">✦</span><span class="about-sparkle sparkle-blue sparkle-small" aria-hidden="true">✧</span><span class="about-sparkle sparkle-yellow sparkle-small" aria-hidden="true">✦</span><div class="about-doodle"><img src="assets/images/profile/about-character.png" alt="Pastel witch character illustration"></div><div class="about-strip-copy"><p class="eyebrow">A LITTLE ABOUT ME</p><a class="about-resume-button" href="pages/about.html">About Me</a><p class="about-thanks">Thanks for your interest in my work.</p></div><div class="about-push-scene" role="img" aria-label="The witch mascot pushing a Clip Studio Paint icon"><img class="about-push-mascot" src="assets/images/profile/Push.gif" alt=""><img class="about-software-icon" src="assets/icons/software/clip-studio.png" alt=""></div></section>
 
     <section class="featured" id="featured" aria-labelledby="featured-title">
       <div class="featured-inner section-wrap">
@@ -71,7 +55,7 @@
 
   </main>
 
-  <footer class="site-footer section-wrap" id="contact"><div class="footer-main footer-main--mascot"><img class="footer-mascot" src="assets/images/profile/RunFast.gif" alt="A tiny witch mascot running across the page"><a class="contact-link" href="pages/about.html">View my resume <span>↗</span></a></div><div class="footer-bottom"><span>© <span class="footer-year">2026</span> Cht_Hon · CREATIVE UNIVERSE</span><span>MADE WITH A LITTLE MAGIC ✳</span></div></footer>
+  <footer class="site-footer section-wrap" id="contact"><div class="footer-main footer-main--mascot"><img class="footer-mascot" src="assets/images/profile/RunFast.gif" alt="A tiny witch mascot running across the page"><a class="contact-link" href="pages/about.html">About Me <span>↗</span></a></div><div class="footer-bottom"><span>© <span class="footer-year">2026</span> Cht_Hon · CREATIVE UNIVERSE</span><span>MADE WITH A LITTLE MAGIC ✳</span></div></footer>
   <script defer src="js/transitions.js"></script>
   <button class="back-to-top" type="button" aria-label="Back to top" title="Back to top"><span aria-hidden="true"></span></button>
 </body>
