@@ -41,63 +41,73 @@ window.PORTFOLIO_PROJECTS = [
     software: [], role: [], genre: '', engine: '', process: [], credits: [], featured: id === 'sample-illustration', mark: '✿', tone
   })),
   {
-    id: 'video-retrynow', title: 'Retry Now', category: 'animation', type: 'University Project', year: '2025',
-    description: 'Add your project description here.', thumbnail: 'https://img.youtube.com/vi/PqkkNYXuCRM/hqdefault.jpg', coverImage: '', gallery: [], video: 'https://youtu.be/PqkkNYXuCRM',
-    software: [], role: [], genre: '', engine: '', process: [], credits: [], featured: false, mark: '▷', tone: 'pink'
+    id: 'video-retrynow', title: 'いますぐ輪廻 - Retry Now', category: 'animation', type: 'University Project', year: '2025',
+    description: 'งานนี้เป็นส่วนนึงของไฟนอลโปรเจค ในวิชาภาพและเสียง มีสมาชิกด้วยกันทั้งหมด 3 คน โดยหน้าที่ที่ได้รับก็จะเป็นการวาดรูปแยกพาร์ทตัวละครทั้งหมด ก่อนนำไปทำ Motion ตัดต่อใส่เพลงและ Effect เพลงนี้จะมาในธีมของสาวน้อยเวทย์มนตร์ผู้กลับชาติมาเกิดวนเวียนซ้ำไปมา', thumbnail: 'https://img.youtube.com/vi/PqkkNYXuCRM/hqdefault.jpg', coverImage: '', gallery: [
+      { src: 'assets/images/projects/retry-now/process/01.png', alt: 'Retry Now character design sheet', caption: 'Character design and separated parts' },
+      { src: 'assets/images/projects/retry-now/process/02.png', alt: 'Retry Now character motion pose sheet', caption: 'Character motion pose exploration' },
+      { src: 'assets/images/projects/retry-now/process/03.png', alt: 'Retry Now character action pose sheet', caption: 'Action poses for the animation' },
+      { src: 'assets/images/projects/retry-now/process/04-after-effects.png', alt: 'Retry Now project timeline in After Effects', caption: 'Compositing and motion work in After Effects' },
+      { src: 'assets/images/projects/retry-now/process/05-clip-studio.png', alt: 'Retry Now character artwork in Clip Studio Paint', caption: 'Character illustration in Clip Studio Paint' }
+    ], video: 'https://youtu.be/PqkkNYXuCRM',
+    software: ['Adobe After Effects / Clip Studio Paint'], role: ['Artist / Editor / VFX'], genre: '', engine: '', process: [], credits: [
+      'なきそ - Music いますぐ輪廻 - Retry Now',
+      'นัฐฆัมพร แก้ววันทา - 3D Background Modeler',
+      'ศิรินทร์ บุญนาดี - UI Designer'], featured: false, mark: '▷', tone: 'pink'
   },
   {
     id: 'video-candy', title: 'Candy', category: 'animation', type: 'Personal Project', year: '2026',
     description: 'Add your project description here.', thumbnail: 'https://img.youtube.com/vi/8dR_BovsJ0I/hqdefault.jpg', coverImage: '', gallery: [], video: 'https://youtu.be/8dR_BovsJ0I',
-    software: [], role: [], genre: '', engine: '', process: [], credits: [], featured: false, mark: '▷', tone: 'pink'
+    software: ['Adobe After Effects / Clip Studio Paint'], role: ['Artist / Editor / VFX'], genre: '', engine: '', process: [], credits: [], featured: false, mark: '▷', tone: 'pink'
   },
   {
     id: 'video-commission01', title: 'Commission 01', category: 'animation', type: 'Commission', year: '2026',
     description: 'Add your project description here.', thumbnail: 'https://img.youtube.com/vi/3BglmeYYl64/hqdefault.jpg', coverImage: '', gallery: [], video: 'https://youtu.be/3BglmeYYl64',
-    software: [], role: [], genre: '', engine: '', process: [], credits: [], featured: false, mark: '▷', tone: 'blue'
+    software: ['Adobe After Effects / Clip Studio Paint'], role: ['Artist / Editor / VFX'], genre: '', engine: '', process: [], credits: [], featured: false, mark: '▷', tone: 'blue'
   },
   {
     id: 'video-commission02', title: 'Commission 02', category: 'animation', type: 'Commission', year: '2026',
     description: 'Add your project description here.', thumbnail: 'https://img.youtube.com/vi/LPNDzbELLG0/hqdefault.jpg', coverImage: '', gallery: [], video: 'https://youtu.be/LPNDzbELLG0',
-    software: [], role: [], genre: '', engine: '', process: [], credits: [], featured: false, mark: '▷', tone: 'yellow'
+    software: ['Adobe After Effects / Clip Studio Paint'], role: ['Artist / Editor / VFX'], genre: '', engine: '', process: [], credits: [], featured: false, mark: '▷', tone: 'yellow'
   },
   {
     id: 'video-tenshisama', title: 'Tenshi Sama', category: 'animation', type: 'Personal Project', year: '2025',
     description: 'Add your project description here.', thumbnail: 'https://img.youtube.com/vi/9V8Zb2h1gbo/hqdefault.jpg', coverImage: '', gallery: [], video: 'https://youtu.be/9V8Zb2h1gbo',
-    software: [], role: [], genre: '', engine: '', process: [], credits: [], featured: false, mark: '▷', tone: 'mint'
+    software: ['Adobe After Effects / Clip Studio Paint'], role: ['Artist / Editor / VFX'], genre: '', engine: '', process: [], credits: [], featured: false, mark: '▷', tone: 'mint'
   },
   {
     id: 'video-kinsei', title: 'Kinsei', category: 'animation', type: 'University Project', year: '2025',
     description: 'Add your project description here.', thumbnail: 'https://img.youtube.com/vi/ACAq2XNpM5A/hqdefault.jpg', coverImage: '', gallery: [], video: 'https://youtu.be/ACAq2XNpM5A',
-    software: [], role: [], genre: '', engine: '', process: [], credits: [], featured: false, mark: '▷', tone: 'mint'
+    software: ['Adobe After Effects / Clip Studio Paint'], role: ['Artist / Editor / VFX'], genre: '', engine: '', process: [], credits: [], featured: false, mark: '▷', tone: 'mint'
   },
   {
     id: 'video-motion', title: 'Motion', category: 'animation', type: 'Personal Project', year: '2026',
     description: 'Add your project description here.', thumbnail: 'https://img.youtube.com/vi/N8HnhgBhk60/hqdefault.jpg', coverImage: '', gallery: [], video: 'https://youtube.com/shorts/N8HnhgBhk60',
-    software: [], role: [], genre: '', engine: '', process: [], credits: [], featured: false, mark: '▷', tone: 'yellow'
+    software: ['Adobe After Effects / Clip Studio Paint'], role: ['Artist / Editor / VFX'], genre: '', engine: '', process: [], credits: [], featured: false, mark: '▷', tone: 'yellow'
   },
   {
     id: 'video-shoudai', title: 'Shoudai', category: 'animation', type: 'Personal Project', year: '2025',
     description: 'Add your project description here.', thumbnail: 'https://img.youtube.com/vi/K_PCf07w4_c/hqdefault.jpg', coverImage: '', gallery: [], video: 'https://youtu.be/K_PCf07w4_c',
-    software: [], role: [], genre: '', engine: '', process: [], credits: [], featured: false, mark: '▷', tone: 'blue'
+    software: ['Adobe After Effects / Clip Studio Paint'], role: ['Artist / Editor / VFX'], genre: '', engine: '', process: [], credits: [], featured: false, mark: '▷', tone: 'blue'
   },
   {
     id: 'video-commission', title: 'Commission03', category: 'animation', type: 'Commission', year: '2025',
     description: 'Add your project description here.', thumbnail: 'https://img.youtube.com/vi/6KvwAx-vrtM/hqdefault.jpg', coverImage: '', gallery: [], video: 'https://youtu.be/6KvwAx-vrtM',
-    software: [], role: [], genre: '', engine: '', process: [], credits: [], featured: false, mark: '▷', tone: 'mint'
+    software: ['Adobe After Effects / Clip Studio Paint'], role: ['Artist / Editor / VFX'], genre: '', engine: '', process: [], credits: [], featured: false, mark: '▷', tone: 'mint'
   },
   {
     id: 'lost-mage', title: 'Lost Mage', category: 'gamedev', type: 'University Project', year: '2025',
     description: '      เกมนี้เป็นส่วนหนึ่งของโปรเจคมิดเทอมที่ทำด้วยตัวคนเดียว โดยระบบเกมจะมีทั้งหมด 3 รูปแบบ คือ Mouse คลิกแล้วลาก , Top Down , Side Scroller \n\nโดยเกมจะมีเนื้อเรื่องเกี่ยวกับพ่อมดที่หลงทางและต้องตามหาเพื่อนๆของเขาให้เจอ โดยตัวเกมจะมีทั้งหมด 3 ด่านด้วยกัน พร้อมกับ 3 เรื่องราวฉากจบของเพื่อนๆแต่ละคนที่แตกต่างกัน',
     thumbnail: 'assets/thumbnails/gamedev/Lost_Mage.jpg', thumbRatio: 1359/785, coverImage: 'assets/images/gamedev/Lost_Mage_01.png',
     gallery: ['assets/images/gamedev/Lost_Mage_02.png', 'assets/images/gamedev/Lost_Mage_03.png', 'assets/images/gamedev/Lost_Mage_04.png', 'assets/images/gamedev/Lost_Mage_05.png', 'assets/images/gamedev/Lost_Mage_06.png'],
-    video: '', playLink: 'https://nt2sayz.itch.io/lost-mage', software: ['Game Maker'], role: ['Artist / Programmer'], genre: '', engine: '', process: [], credits: [], featured: true, mark: '✧', tone: 'mint'
+    video: '', playLink: 'https://nt2sayz.itch.io/lost-mage', software: ['Game Maker'], role: ['Artist / Programmer'], genre: '', engine: '', process: [], credits: [
+      'Music - The final of Fantasy by xDeviruchi'], featured: true, mark: '✧', tone: 'mint'
   },
   {
     id: 'jamais-vu', title: 'Jamais Vu', category: 'gamedev', type: 'Game Jam', year: '2026',
     description: '      เกมนี้เป็นเกมแนว Point and Click โปรเจคนี้เป็นส่วนหนึ่งของกิจกรรม ICT Game Jam ของทางมหาวิทยาลัย โดยใช้เวลาในการพัฒนาทั้งหมด 48 ชั่วโมง โดยหัวข้อของกิจกรรมนี้คือ "Parallel", ทางเราได้รับเป็น Programmer หลักของโปรเจคเกมนี้ซึ่งได้ทำในส่วนของระบบเกมเพลย์ตั้งแต่ต้นจนจบ',
     thumbnail: 'assets/thumbnails/gamedev/JamaisVu.jpg', thumbRatio: 1919/1079, coverImage: 'assets/images/gamedev/JamaisVu_01.png',
     gallery: ['assets/images/gamedev/JamaisVu_02.png', 'assets/images/gamedev/JamaisVu_03.png', 'assets/images/gamedev/JamaisVu_04.png', 'assets/images/gamedev/JamaisVu_05.png', 'assets/images/gamedev/JamaisVu_06.png'],
-    video: '', playLink: 'https://nt2sayz.itch.io/jamais-vu', software: ['Unity'], role: ['Programmer'], genre: '', engine: '', process: [], credits: [
+    video: '', playLink: 'https://nt2sayz.itch.io/jamais-vu', software: ['Unity'], role: ['Game Designer / Programmer'], genre: '', engine: '', process: [], credits: [
   'มิญชญา พงษ์แก้ว - Artist / Sound Designer',
   'ศุภัสสรา สหายา - Artist / Sound Designer',
   'จอมขวัญ สุขไชยศรี - Artist',

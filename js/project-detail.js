@@ -13,6 +13,9 @@
     return;
   }
 
+  if (project.category === 'gamedev') root.classList.add('project-detail--game');
+  if (project.category === 'animation') root.classList.add('project-detail--animation');
+
   const list = (values = []) => values.length ? `<ul>${values.map((value) => `<li>${escape(value)}</li>`).join('')}</ul>` : '<p>Details coming soon.</p>';
   const description = String(project.description || '').trim().split(/\n\s*\n/).filter(Boolean).map((paragraph) => `<p>${paragraph.split(/\n/).map(escape).join('<br>')}</p>`).join('');
   const videoId = youtubeId(project.video);
@@ -49,7 +52,7 @@
     <section class="detail-heading"><p class="eyebrow">${escape(project.type)} · ${escape(project.year)}</p><h1>${escape(project.title)}<span class="heading-dot">.</span></h1></section>
     <div class="detail-cover">${cover}</div>
     <div class="detail-columns"><section class="detail-section"><h2>About this project</h2>${description}</section><aside class="project-facts"><h2>Project notes</h2><dl><dt>Year</dt><dd>${escape(project.year)}</dd><dt>Category</dt><dd>${escape(project.type)}</dd>${project.genre ? `<dt>Genre</dt><dd>${escape(project.genre)}</dd>` : ''}${project.engine ? `<dt>Engine</dt><dd>${escape(project.engine)}</dd>` : ''}<dt>My role</dt><dd>${(project.role || []).map(escape).join(', ') || 'Details coming soon.'}</dd><dt>Software</dt><dd>${(project.software || []).map(escape).join(', ') || 'Details coming soon.'}</dd></dl>${playLink}</aside></div>
-    ${gallery ? `<section class="detail-section"><h2>${project.category === 'gamedev' ? 'Screenshots & artwork' : 'Gallery'}</h2>${project.category === 'gamedev' ? `<div class="game-gallery-shell"><button class="game-gallery-arrow" type="button" data-gallery-scroll="prev" aria-label="Scroll screenshots left">‹</button><div class="detail-gallery detail-gallery--carousel" tabindex="0" aria-label="Project images">${gallery}</div><button class="game-gallery-arrow" type="button" data-gallery-scroll="next" aria-label="Scroll screenshots right">›</button></div>` : `<div class="detail-gallery" tabindex="0" aria-label="Project images">${gallery}</div>`}</section>` : ''}
+    ${gallery ? `<section class="detail-section"><h2>${project.id === 'video-retrynow' ? 'Production Process' : project.category === 'gamedev' ? 'Screenshots & artwork' : 'Gallery'}</h2>${project.category === 'gamedev' ? `<div class="game-gallery-shell"><button class="game-gallery-arrow" type="button" data-gallery-scroll="prev" aria-label="Scroll screenshots left">‹</button><div class="detail-gallery detail-gallery--carousel" tabindex="0" aria-label="Project images">${gallery}</div><button class="game-gallery-arrow" type="button" data-gallery-scroll="next" aria-label="Scroll screenshots right">›</button></div>` : `<div class="detail-gallery${project.id === 'video-retrynow' ? ' detail-gallery--process' : ''}" tabindex="0" aria-label="Project images">${gallery}</div>`}</section>` : ''}
     ${videoSection}
     <section class="detail-section"><p class="eyebrow">THANK YOU</p><h2>Credits</h2>${list(project.credits)}</section>`;
   document.title = `${project.title} — My Creative Universe`;
