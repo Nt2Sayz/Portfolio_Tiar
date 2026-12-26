@@ -13,6 +13,7 @@
   <script defer src="js/media-protection.js"></script>
   <script defer src="data/projects.js"></script>
   <script defer src="js/featured.js"></script>
+  <script defer src="js/rigging-lightbox.js"></script>
   <script defer src="js/back-to-top.js"></script>
 </head>
 <body data-section="home" data-root="">
@@ -43,6 +44,31 @@
           <dd>Artist / Editor / VFX</dd></div><div><dt>Tools</dt>
             <dd>Adobe After Effects / Clip Studio Paint</dd></div></dl><a class="retry-project-link" href="pages/project.html?id=video-retrynow">คลิกดูรายละเอียดเพิ่มเติม <span aria-hidden="true">↗</span></a></div>
     </section>
+
+    <section class="rigging-showcase" aria-labelledby="rigging-title">
+      <div class="rigging-inner section-wrap">
+        <div class="rigging-grid">
+          <div class="rigging-left">
+            <div class="rigging-heading">
+              <img class="rigging-title-icon" src="assets/icons/software/spine-2d.png" alt="Spine 2D logo">
+              <div class="rigging-title-copy"><p class="eyebrow">SPINE 2D · ANIMATION STUDY</p><h2 id="rigging-title">2D Rigging<span class="heading-dot">.</span></h2>
+                <p class="rigging-description">ผลงานตัวอย่างที่ลองฝึกใช้โปรแกรม Spine 2D สำหรับงาน 2D Rigging พร้อม Animation Loop แบบสั้นๆ</p></div>
+            </div>
+            <div class="rigging-side">
+              <article class="rigging-card" data-rigging-expand role="button" tabindex="0" aria-label="ขยายคลิป Rig 01"><div class="rigging-video-wrap rigging-video-wrap--rig"><video autoplay muted loop playsinline preload="auto" aria-hidden="true" tabindex="-1"><source src="assets/videos/rigging/rig01.mp4" type="video/mp4"></video></div></article>
+              <article class="rigging-card" data-rigging-expand data-rigging-size="large" role="button" tabindex="0" aria-label="ขยายคลิป Animation 02"><div class="rigging-video-wrap rigging-video-wrap--wide"><video autoplay muted loop playsinline preload="auto" aria-hidden="true" tabindex="-1"><source src="assets/videos/rigging/animation02.mp4" type="video/mp4"></video></div></article>
+            </div>
+          </div>
+          <article class="rigging-card rigging-card--feature rigging-main" data-rigging-expand role="button" tabindex="0" aria-label="ขยายคลิป Animation 01">
+            <div class="rigging-video-wrap rigging-video-wrap--feature"><video autoplay muted loop playsinline preload="auto" aria-hidden="true" tabindex="-1"><source src="assets/videos/rigging/animation01.mp4" type="video/mp4"></video></div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <dialog class="rigging-lightbox" data-rigging-lightbox aria-label="ตัวเล่นวิดีโอ 2D Rigging">
+      <button class="rigging-lightbox-close" data-rigging-close type="button" aria-label="ปิดวิดีโอ">×</button>
+      <video autoplay muted loop playsinline></video>
+    </dialog>
 
     <section class="featured" id="featured" aria-labelledby="featured-title">
       <div class="featured-inner section-wrap">
