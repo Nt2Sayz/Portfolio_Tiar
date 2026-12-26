@@ -316,3 +316,17 @@
 @media(max-width:760px){.retry-feature{grid-template-columns:1fr;gap:22px;margin:0 auto 62px;padding:20px;border-radius:17px}.retry-copy h2{font-size:34px}.retry-subtitle{margin:8px 0 14px}.retry-details{margin-top:18px}}
 @media(max-width:760px){.hero-banner--video{width:calc(100% - 40px)}}
 @media(max-width:480px){.hero-banner--video{width:calc(100% - 32px)}.retry-feature{padding:15px}.retry-details{gap:8px}.retry-details dd{font-size:9px}}
+
+/* Improve reading comfort on the About Me resume page. */
+body[data-section="about"] .page-kicker{font-size:11px}
+body[data-section="about"] .about-page-hero--resume .about-lead{font-size:17px;line-height:1.9}
+body[data-section="about"] .about-page-hero--resume .about-lead-heading{font-size:clamp(24px,2.5vw,31px)}
+body[data-section="about"] .resume-panel>.eyebrow{font-size:15px}
+body[data-section="about"] .profile-facts dt{font-size:12px;line-height:1.45}
+body[data-section="about"] .profile-facts dd{font-size:15px;line-height:1.65}
+body[data-section="about"] .software-list--labeled .software-item{font-size:12px;line-height:1.45}
+body[data-section="about"] .education-timeline li{font-size:14px;line-height:1.65}
+body[data-section="about"] .education-timeline li span{font-size:12px;line-height:1.55}
+body[data-section="about"] .about-contact-list small{font-size:11px}
+body[data-section="about"] .about-contact-list strong,body[data-section="about"] .about-contact-list a{font-size:14px;line-height:1.6}
+body[data-section="about"] .page-footer{font-size:10px}
