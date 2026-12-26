@@ -290,11 +290,10 @@
 @media(max-width:760px){.about-strip{grid-template-columns:minmax(0,1fr)}.about-strip-copy{grid-column:1/-1}.about-push-scene{position:relative;right:auto;bottom:auto;grid-column:1/-1;justify-self:end;margin:-8px 3% 0 0}.footer-main--mascot{align-items:center;flex-direction:row;justify-content:space-between;min-height:150px}.footer-mascot{width:clamp(78px,22vw,120px)}}
 @media(max-width:760px){.about-strip-copy{transform:none}.about-doodle{width:min(356px,60.5vw);height:min(467px,79.2vw)}}
 @media(prefers-reduced-motion:reduce){.about-sparkle,.about-doodle img{animation:none}}
-.hero-banner--video{display:block;width:min(calc(100% - 64px),1500px);aspect-ratio:16/9;margin:0 auto 32px;position:relative;overflow:visible;cursor:pointer;background:transparent}
-.hero-banner--video::before{content:"";position:absolute;z-index:0;top:0;bottom:0;left:50%;width:100vw;transform:translateX(-50%);background:#12031B}
-.hero-banner-video{position:absolute;z-index:1;inset:0;width:100%;height:100%;object-fit:contain}
-.hero-banner--video::after{display:none}
-.hero-banner--video:focus-visible{outline:3px solid #cbb4e6;outline-offset:4px}
+.hero-banner--image{display:block;width:100vw;aspect-ratio:2816/1184;margin:0 calc((100% - 100vw)/2) 32px;position:relative;overflow:hidden;cursor:pointer;background:#12031b}
+.hero-banner-image{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+.hero-banner--image::after{display:none}
+.hero-banner--image:focus-visible{outline:3px solid #cbb4e6;outline-offset:4px}
 .retry-feature{display:grid;width:100%;grid-template-columns:minmax(0,1.5fr) minmax(280px,.8fr);align-items:center;gap:clamp(24px,5vw,64px);margin:20px auto 82px;padding:clamp(22px,3.5vw,46px);border:1px solid rgba(155,130,176,.2);border-radius:22px;background:linear-gradient(125deg,rgba(231,220,248,.48),rgba(255,241,227,.72) 48%,rgba(225,242,248,.58));box-shadow:0 16px 40px rgba(113,93,132,.07)}
 .retry-video-frame{position:relative;aspect-ratio:16/9;overflow:hidden;border-radius:15px;background:#211d27;box-shadow:0 12px 30px rgba(46,37,58,.14)}
 .retry-video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
@@ -314,8 +313,7 @@
 .detail-gallery--process .detail-gallery-item:last-child:nth-child(odd){grid-column:1/-1;width:calc((100% - 18px)/2);justify-self:center}
 @media(max-width:600px){.detail-gallery--process{grid-template-columns:1fr;gap:14px}.detail-gallery--process .detail-gallery-item,.detail-gallery--process .detail-gallery-item:last-child:nth-child(odd){width:100%;grid-column:auto}}
 @media(max-width:760px){.retry-feature{grid-template-columns:1fr;gap:22px;margin:0 auto 62px;padding:20px;border-radius:17px}.retry-copy h2{font-size:34px}.retry-subtitle{margin:8px 0 14px}.retry-details{margin-top:18px}}
-@media(max-width:760px){.hero-banner--video{width:calc(100% - 40px)}}
-@media(max-width:480px){.hero-banner--video{width:calc(100% - 32px)}.retry-feature{padding:15px}.retry-details{gap:8px}.retry-details dd{font-size:9px}}
+@media(max-width:480px){.retry-feature{padding:15px}.retry-details{gap:8px}.retry-details dd{font-size:9px}}
 
 /* Improve reading comfort on the About Me resume page. */
 body[data-section="about"] .page-kicker{font-size:11px}
